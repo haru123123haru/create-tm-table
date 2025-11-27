@@ -1,0 +1,6 @@
+# Excel data files (experimental data)
+*.xlsx
+
+# Python cache
+__pycache__/
+*.pyc
